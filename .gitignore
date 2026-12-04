@@ -1,0 +1,17 @@
+# dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# lecture source assets stay local: originals, extracts, archives
+source/
+*.pptx
+*.ppt
+*.zip
+
+# editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store

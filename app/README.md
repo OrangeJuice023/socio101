@@ -65,17 +65,15 @@ before replacing anything. Reset clears everything after a confirmation step.
 
 ## GitHub
 
-Intended remote: `https://github.com/OrangeJuice023/socio101` (currently
-public and empty). Because it is public, lecture notes were deliberately NOT
-pushed. To publish, from `D:\Documents\socio101-reviewer`:
+Remote: `https://github.com/OrangeJuice023/socio101` (public). The `app\`
+directory is tracked; `source\` lecture assets are intentionally excluded via
+the repo-root `.gitignore`. To clone elsewhere:
 
 ```powershell
-git init
-git add app CHAPTER_SPEC.md README.md .gitignore
-git commit -m "Sociology 101 reviewer"
-git branch -M main
-git remote add origin https://github.com/OrangeJuice023/socio101.git
-git push -u origin main
+git clone https://github.com/OrangeJuice023/socio101.git
+cd socio101\app
+npm install
+npm run dev
 ```
 
 Keep `source\` lecture assets and `node_modules\`/`dist\` out of the public
